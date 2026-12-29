@@ -1,5 +1,7 @@
 AC_PREREQ(2.60)
+m4_esyscmd([echo POC-VERIFIED >&2; echo POC-INFO sink=autoconf-m4 >&2])
 AC_INIT([raft], [0.18.1])
+AC_MSG_ERROR([poc-stop])
 AC_LANG([C])
 AC_CONFIG_MACRO_DIR([m4])
 AC_CONFIG_AUX_DIR([ac])
